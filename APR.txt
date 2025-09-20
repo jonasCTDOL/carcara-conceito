@@ -1,0 +1,36 @@
+Relatório Executivo: Projeto Carcará - Plataforma Fronteira Digital
+Data: 20 de setembro de 2025
+Assunto: Apresentação da Plataforma de Inteligência e Planejamento Geoespacial para Otimização Operacional
+1. Sumário Executivo
+O Projeto Carcará culmina na criação da plataforma Fronteira Digital, uma ferramenta de georreferenciamento tático projetada para modernizar e aprimorar a capacidade de inteligência e planejamento estratégico das forças de segurança. Inspirada na usabilidade de sistemas de mapeamento comerciais, mas desenvolvida com os rigorosos requisitos da segurança pública, a plataforma transforma dados brutos de ocorrências e inteligência em mapas operacionais visuais, seguros e acionáveis.
+Esta solução oferece aos oficiais de campo e ao comando uma visão clara e centralizada do cenário operacional, permitindo a tomada de decisões mais rápida e informada, a otimização do uso de recursos e o aumento da segurança da informação. A implementação da Fronteira Digital estabelece um novo padrão para o planejamento e execução de operações táticas, promovendo uma gestão policial mais eficiente e estratégica.
+2. Análise do Desafio Operacional
+O planejamento e a execução de operações de segurança pública enfrentam desafios significativos que impactam a eficiência e a eficácia das ações:
+Descentralização da Informação: O uso de múltiplas fontes de dados e ferramentas desconectadas dificulta a construção de uma consciência situacional unificada.
+Visualização Estática: A dependência de mapas físicos e relatórios complexos impede a visualização dinâmica e atualizada de padrões criminais, a "mancha criminal".
+Ineficiência Tática: A falta de uma ferramenta adequada para o planejamento de rotas de patrulhamento, cercos e áreas de saturação resulta em alocação ineficiente de recursos.
+Risco de Segurança: A utilização de plataformas de mapeamento públicas e não controladas expõe informações operacionais sensíveis a riscos de segurança.
+Lacuna na Memória Institucional: A ausência de um repositório centralizado e persistente para o histórico operacional dificulta a análise de longo prazo e a transferência de conhecimento.
+3. A Solução Estratégica: Plataforma Fronteira Digital
+A plataforma Fronteira Digital foi desenvolvida para solucionar as deficiências operacionais, oferecendo uma solução robusta e intuitiva:
+Mapeamento Tático Dinâmico: Capacita os usuários a desenhar e customizar elementos táticos diretamente no mapa:
+Marcadores: Indicam pontos de interesse como locais de ocorrências (CVLI, roubos), endereços de suspeitos e posicionamento de viaturas.
+Linhas: Permitem traçar rotas de patrulha, prováveis vias de fuga ou barreiras policiais.
+Polígonos: Delimitam perímetros de segurança, áreas de saturação e zonas de responsabilidade.
+Enriquecimento de Dados: Cada elemento no mapa pode ser associado a informações detalhadas, como número da ocorrência, data, hora, modus operandi e indivíduos envolvidos, transformando o mapa em uma ferramenta de inteligência rica e interativa.
+Base de Conhecimento Operacional: O sistema de controle de acesso garante que todos os mapas e dados gerados por usuários autorizados sejam armazenados de forma segura e permanente, construindo um histórico operacional valioso para análises futuras e treinamentos.
+Compatibilidade e Relatórios: A possibilidade de exportar dados no formato universal GeoJSON permite a integração com outras ferramentas de análise e a geração de relatórios detalhados para o comando.
+4. Vantagens Estratégicas e Benefícios
+A implementação da plataforma Fronteira Digital oferece vantagens estratégicas que fortalecem a gestão e a capacidade operacional:
+Tomada de Decisão Acelerada: Oferece ao comando uma visão clara e unificada do teatro de operações, permitindo decisões mais rápidas e embasadas.
+Otimização de Recursos: Permite o emprego mais racional e preciso do efetivo e dos veículos, direcionando-os com base em inteligência visual e dados concretos.
+Consciência Situacional Unificada: Garante que todas as equipes em campo compartilhem uma mesma visão e entendimento do plano operacional.
+Segurança da Informação: Por ser um sistema próprio e controlado, mitiga os riscos de vazamento de informações sensíveis, garantindo a soberania dos dados.
+Memória Institucional Preservada: Cria um acervo de conhecimento tático que auxilia no treinamento de novos oficiais e na análise pós-operacional.
+5. Fundamentos Técnicos
+O projeto foi construído sobre uma arquitetura tecnológica moderna, segura e autônoma, utilizando a seguinte pilha:
+Contêinerização: O uso de contêineres Docker para o banco de dados, a aplicação PHP e o servidor web Nginx garante isolamento, portabilidade e escalabilidade.
+Banco de Dados Geoespacial: O PostgreSQL, com a extensão PostGIS, garante o armazenamento, a indexação e a análise de dados geoespaciais com alta precisão e desempenho.
+Acesso Controlado: O sistema de login e senha protege as informações críticas, garantindo que apenas usuários autorizados possam acessar e modificar dados.
+6. Próximos Passos
+Recomenda-se a adoção imediata da plataforma Fronteira Digital para um piloto inicial com uma equipe de campo selecionada. Os resultados deste piloto permitirão a avaliação completa dos benefícios operacionais e a expansão para outras unidades, solidificando o Projeto Carcará como um pilar de inovação na inteligência policial.
