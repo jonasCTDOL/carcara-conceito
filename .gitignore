@@ -1,0 +1,8 @@
+# Ignora a pasta de uploads de imagem
+/php/uploads/
+
+# Ignora o volume de dados do banco
+db_data/
+
+# Ignora arquivos de configuração de ambiente local
+.env
